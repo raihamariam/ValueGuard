@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background: #05070d;
+  color: #e6e9ef;
+}
+
+::selection {
+  background: #3fd6c4;
+  color: #05070d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.grid-glow {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(79, 141, 255, 0.08), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(63, 214, 196, 0.06), transparent 40%);
+}
