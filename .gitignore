@@ -36,3 +36,5 @@ next-env.d.ts
 # source documents (not app code)
 *.pdf
 *.docx
+
+.vercel
